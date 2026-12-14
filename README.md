@@ -14,9 +14,10 @@ Before my Master's, I spent four years leading IT at a school of about 1,800 stu
 
 ### Skills
 
-- **Networking and security:** TCP/IP, DNS, DHCP, VLANs, firewalls, Zeek, Wireshark, tcpdump
-- **Systems:** Linux, Windows, Docker, Git
-- **Programming:** Python, JavaScript, Node.js, React, MongoDB
+- **Networking:** TCP/IP, DNS, DHCP, routing and switching (Cisco), network troubleshooting
+- **Security:** network monitoring (Zeek, tcpdump), application security (authentication, access control, input validation)
+- **Systems and tools:** Windows, macOS, Linux, Docker, Git
+- **Programming and web:** Python, JavaScript, React, Node.js, Express, MongoDB
 
 ### Certifications
 
